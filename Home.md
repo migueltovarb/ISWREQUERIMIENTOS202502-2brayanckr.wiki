@@ -1,4 +1,4 @@
-# **Sistema de gestión de Turnos para laboratorios informáticos**
+## **Sistema de gestión de Turnos para laboratorios informáticos**
 ## Descripción del proyecto
 
 El Sistema de Gestión de Turnos para Laboratorios Informáticos es una solución web integral diseñada para optimizar la administración y uso de los recursos tecnológicos en instituciones educativas. El sistema automatiza el proceso de reserva de equipos de cómputo, elimina conflictos por doble asignación, y proporciona visibilidad en tiempo real sobre la disponibilidad de los laboratorios.
